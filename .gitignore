@@ -1,0 +1,32 @@
+# Gradle & build outputs
+.gradle/
+.kotlin/
+build/
+**/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Local SDK / machine config
+local.properties
+
+# Keystores / signing
+*.jks
+*.keystore
+
+# Exported personal trip data / CSV dumps
+TripJar_Export/
+*.csv
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS / misc
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
